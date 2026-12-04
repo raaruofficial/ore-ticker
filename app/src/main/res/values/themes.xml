@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash/host theme only; the app itself is Compose Material 3
+         with the Obsidian & Ore tokens (ui/theme/Theme.kt). -->
+    <style name="Theme.OreTicker" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B0A08</item>
+        <item name="android:statusBarColor">#0B0A08</item>
+        <item name="android:navigationBarColor">#0B0A08</item>
+    </style>
+</resources>

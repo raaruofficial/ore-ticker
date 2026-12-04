@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher foreground: an amber ore nugget (rotated square with a
+     gem core) on the adaptive-icon safe zone. Placeholder-grade brand
+     mark drawn from the Obsidian & Ore tokens; the listing pack's final
+     icon is a seal-time asset, not a build blocker. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="45">
+        <path
+            android:pathData="M30,30 L78,30 L78,78 L30,78 Z"
+            android:fillColor="#F0A832" />
+    </group>
+    <path
+        android:pathData="M54,40 L68,54 L54,68 L40,54 Z"
+        android:fillColor="#37E0D8" />
+</vector>

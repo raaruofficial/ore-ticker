@@ -1,0 +1,19 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+/build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Feed runtime artifacts (the feed's cache + logs are machine state,
+# never source)
+feed/state/
+feed/*.log
+__pycache__/
+
+# OS / editor
+.DS_Store
+.idea/
