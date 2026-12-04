@@ -1,0 +1,822 @@
+{
+ "meta": {
+  "feed": "ore-round-ticker",
+  "feed_version": "1.0.0",
+  "generated_at": "2026-12-04T04:44:20.549557+00:00",
+  "freshness": {
+   "watermark_round": 496632,
+   "watermark_updated_at": "2026-12-04T04:43:43.576948+00:00"
+  },
+  "sources": {
+   "settled_rounds": "ore-poller data/rounds_v4.jsonl (read-only)",
+   "motherlode_latest": "ore-poller state/motherlode_alert.json (read-only)",
+   "wallet_history": "ore-poller data/miners_v4.jsonl + data/deploys/ (read-only)",
+   "live_round": "ORE Board + Round accounts via public RPC"
+  }
+ },
+ "latest_alert": {
+  "round": 496499,
+  "motherlode_ore": 24.2,
+  "winner_tile": 23,
+  "total_miners": 169,
+  "total_deployed_sol": 9.062886161,
+  "collected_at": "2026-12-04T01:46:50.523497+00:00",
+  "detected_at": "2026-12-04T01:47:37.915216+00:00"
+ },
+ "history": [
+  {
+   "round": 496499,
+   "motherlode_ore": 24.2,
+   "winner_tile": 23,
+   "total_miners": 169,
+   "total_deployed_sol": 9.062886161,
+   "collected_at": "2026-12-04T01:46:50.523497+00:00"
+  },
+  {
+   "round": 496378,
+   "motherlode_ore": 11.6,
+   "winner_tile": 16,
+   "total_miners": 162,
+   "total_deployed_sol": 8.748092638,
+   "collected_at": "2026-12-03T23:08:12.742283+00:00"
+  },
+  {
+   "round": 496320,
+   "motherlode_ore": 82.0,
+   "winner_tile": 17,
+   "total_miners": 149,
+   "total_deployed_sol": 10.31217412,
+   "collected_at": "2026-12-03T21:52:39.042361+00:00"
+  },
+  {
+   "round": 495910,
+   "motherlode_ore": 91.8,
+   "winner_tile": 3,
+   "total_miners": 157,
+   "total_deployed_sol": 10.231538802,
+   "collected_at": "2026-12-03T12:51:03.046956+00:00"
+  },
+  {
+   "round": 495451,
+   "motherlode_ore": 85.4,
+   "winner_tile": 4,
+   "total_miners": 155,
+   "total_deployed_sol": 10.378586002,
+   "collected_at": "2026-12-03T02:45:53.124248+00:00"
+  },
+  {
+   "round": 495024,
+   "motherlode_ore": 98.2,
+   "winner_tile": 1,
+   "total_miners": 152,
+   "total_deployed_sol": 10.515353112,
+   "collected_at": "2026-12-02T17:24:09.356238+00:00"
+  },
+  {
+   "round": 494533,
+   "motherlode_ore": 144.8,
+   "winner_tile": 22,
+   "total_miners": 160,
+   "total_deployed_sol": 11.586070196,
+   "collected_at": "2026-12-02T06:37:11.265201+00:00"
+  },
+  {
+   "round": 493809,
+   "motherlode_ore": 86.2,
+   "winner_tile": 18,
+   "total_miners": 177,
+   "total_deployed_sol": 10.44571739,
+   "collected_at": "2026-12-01T21:31:51.223666+00:00"
+  },
+  {
+   "round": 493378,
+   "motherlode_ore": 25.6,
+   "winner_tile": 17,
+   "total_miners": 152,
+   "total_deployed_sol": 9.524770325,
+   "collected_at": "2026-12-01T21:25:04.254028+00:00"
+  },
+  {
+   "round": 492538,
+   "motherlode_ore": 336.8,
+   "winner_tile": 16,
+   "total_miners": 179,
+   "total_deployed_sol": 17.722466187,
+   "collected_at": "2026-11-30T11:29:42.391196+00:00"
+  },
+  {
+   "round": 490854,
+   "motherlode_ore": 263.4,
+   "winner_tile": 4,
+   "total_miners": 171,
+   "total_deployed_sol": 15.376478977,
+   "collected_at": "2026-11-28T22:45:34.592668+00:00"
+  },
+  {
+   "round": 489537,
+   "motherlode_ore": 72.0,
+   "winner_tile": 3,
+   "total_miners": 171,
+   "total_deployed_sol": 11.57478762,
+   "collected_at": "2026-11-27T18:10:57.376365+00:00"
+  },
+  {
+   "round": 489177,
+   "motherlode_ore": 137.6,
+   "winner_tile": 8,
+   "total_miners": 175,
+   "total_deployed_sol": 12.146241413,
+   "collected_at": "2026-11-27T10:20:05.714182+00:00"
+  },
+  {
+   "round": 488489,
+   "motherlode_ore": 238.4,
+   "winner_tile": 12,
+   "total_miners": 187,
+   "total_deployed_sol": 15.000409862,
+   "collected_at": "2026-11-26T19:20:40.675260+00:00"
+  },
+  {
+   "round": 487297,
+   "motherlode_ore": 154.0,
+   "winner_tile": 5,
+   "total_miners": 173,
+   "total_deployed_sol": 11.446975418,
+   "collected_at": "2026-11-25T17:21:37.346597+00:00"
+  },
+  {
+   "round": 486527,
+   "motherlode_ore": 191.4,
+   "winner_tile": 1,
+   "total_miners": 192,
+   "total_deployed_sol": 13.554304939,
+   "collected_at": "2026-11-25T00:36:43.300794+00:00"
+  },
+  {
+   "round": 485570,
+   "motherlode_ore": 147.4,
+   "winner_tile": 7,
+   "total_miners": 175,
+   "total_deployed_sol": 12.32265439,
+   "collected_at": "2026-11-24T03:46:36.078304+00:00"
+  },
+  {
+   "round": 484833,
+   "motherlode_ore": 4.0,
+   "winner_tile": 17,
+   "total_miners": 172,
+   "total_deployed_sol": 9.258355268,
+   "collected_at": "2026-11-23T11:43:06.476308+00:00"
+  },
+  {
+   "round": 484813,
+   "motherlode_ore": 34.2,
+   "winner_tile": 4,
+   "total_miners": 169,
+   "total_deployed_sol": 10.146178215,
+   "collected_at": "2026-11-23T11:16:57.950635+00:00"
+  },
+  {
+   "round": 484642,
+   "motherlode_ore": 58.6,
+   "winner_tile": 9,
+   "total_miners": 174,
+   "total_deployed_sol": 10.92089393,
+   "collected_at": "2026-11-23T07:33:35.198009+00:00"
+  },
+  {
+   "round": 484349,
+   "motherlode_ore": 69.8,
+   "winner_tile": 16,
+   "total_miners": 172,
+   "total_deployed_sol": 11.356431145,
+   "collected_at": "2026-11-23T01:10:12.095170+00:00"
+  },
+  {
+   "round": 484000,
+   "motherlode_ore": 0.8,
+   "winner_tile": 21,
+   "total_miners": 168,
+   "total_deployed_sol": 9.400106222,
+   "collected_at": "2026-11-22T17:33:56.120419+00:00"
+  },
+  {
+   "round": 483996,
+   "motherlode_ore": 167.0,
+   "winner_tile": 2,
+   "total_miners": 178,
+   "total_deployed_sol": 12.421950019,
+   "collected_at": "2026-11-22T17:28:41.725298+00:00"
+  },
+  {
+   "round": 483161,
+   "motherlode_ore": 59.6,
+   "winner_tile": 19,
+   "total_miners": 184,
+   "total_deployed_sol": 10.233021475,
+   "collected_at": "2026-11-21T23:18:36.438020+00:00"
+  },
+  {
+   "round": 482863,
+   "motherlode_ore": 15.0,
+   "winner_tile": 14,
+   "total_miners": 183,
+   "total_deployed_sol": 9.473590613,
+   "collected_at": "2026-11-21T16:51:14.477985+00:00"
+  },
+  {
+   "round": 482788,
+   "motherlode_ore": 344.2,
+   "winner_tile": 9,
+   "total_miners": 203,
+   "total_deployed_sol": 15.358906505,
+   "collected_at": "2026-11-21T15:13:52.557902+00:00"
+  },
+  {
+   "round": 481067,
+   "motherlode_ore": 68.0,
+   "winner_tile": 24,
+   "total_miners": 172,
+   "total_deployed_sol": 10.159910046,
+   "collected_at": "2026-11-20T02:03:44.631419+00:00"
+  },
+  {
+   "round": 480727,
+   "motherlode_ore": 11.8,
+   "winner_tile": 2,
+   "total_miners": 165,
+   "total_deployed_sol": 9.680883265,
+   "collected_at": "2026-11-19T18:42:25.308697+00:00"
+  },
+  {
+   "round": 480668,
+   "motherlode_ore": 24.0,
+   "winner_tile": 6,
+   "total_miners": 162,
+   "total_deployed_sol": 10.04595082,
+   "collected_at": "2026-11-19T17:25:29.116313+00:00"
+  },
+  {
+   "round": 480548,
+   "motherlode_ore": 37.8,
+   "winner_tile": 16,
+   "total_miners": 177,
+   "total_deployed_sol": 10.361463147,
+   "collected_at": "2026-11-19T14:50:35.570374+00:00"
+  },
+  {
+   "round": 480359,
+   "motherlode_ore": 5.4,
+   "winner_tile": 6,
+   "total_miners": 164,
+   "total_deployed_sol": 9.527289317,
+   "collected_at": "2026-11-19T10:43:56.037419+00:00"
+  },
+  {
+   "round": 480332,
+   "motherlode_ore": 46.2,
+   "winner_tile": 9,
+   "total_miners": 167,
+   "total_deployed_sol": 10.593025144,
+   "collected_at": "2026-11-19T10:08:56.568909+00:00"
+  },
+  {
+   "round": 480101,
+   "motherlode_ore": 183.0,
+   "winner_tile": 5,
+   "total_miners": 175,
+   "total_deployed_sol": 12.292677503,
+   "collected_at": "2026-11-19T05:09:40.063622+00:00"
+  },
+  {
+   "round": 479186,
+   "motherlode_ore": 33.0,
+   "winner_tile": 18,
+   "total_miners": 193,
+   "total_deployed_sol": 10.9992914,
+   "collected_at": "2026-11-18T09:20:22.971623+00:00"
+  },
+  {
+   "round": 479021,
+   "motherlode_ore": 46.2,
+   "winner_tile": 19,
+   "total_miners": 189,
+   "total_deployed_sol": 11.206226293,
+   "collected_at": "2026-11-18T05:46:14.668871+00:00"
+  },
+  {
+   "round": 478790,
+   "motherlode_ore": 22.4,
+   "winner_tile": 9,
+   "total_miners": 188,
+   "total_deployed_sol": 10.753070916,
+   "collected_at": "2026-11-18T00:46:13.160564+00:00"
+  },
+  {
+   "round": 478678,
+   "motherlode_ore": 93.2,
+   "winner_tile": 4,
+   "total_miners": 185,
+   "total_deployed_sol": 11.868120996,
+   "collected_at": "2026-11-17T22:20:43.661711+00:00"
+  },
+  {
+   "round": 478212,
+   "motherlode_ore": 47.4,
+   "winner_tile": 16,
+   "total_miners": 175,
+   "total_deployed_sol": 11.220751145,
+   "collected_at": "2026-11-17T12:16:15.488393+00:00"
+  },
+  {
+   "round": 477975,
+   "motherlode_ore": 125.4,
+   "winner_tile": 23,
+   "total_miners": 191,
+   "total_deployed_sol": 12.085526649,
+   "collected_at": "2026-11-17T07:10:17.776207+00:00"
+  },
+  {
+   "round": 477348,
+   "motherlode_ore": 403.2,
+   "winner_tile": 4,
+   "total_miners": 218,
+   "total_deployed_sol": 21.366510939,
+   "collected_at": "2026-11-16T17:33:42.393533+00:00"
+  },
+  {
+   "round": 475332,
+   "motherlode_ore": 86.0,
+   "winner_tile": 7,
+   "total_miners": 182,
+   "total_deployed_sol": 11.138574926,
+   "collected_at": "2026-11-14T21:40:50.610005+00:00"
+  },
+  {
+   "round": 474902,
+   "motherlode_ore": 262.2,
+   "winner_tile": 1,
+   "total_miners": 197,
+   "total_deployed_sol": 16.466141384,
+   "collected_at": "2026-11-14T12:24:04.847116+00:00"
+  },
+  {
+   "round": 473591,
+   "motherlode_ore": 217.4,
+   "winner_tile": 4,
+   "total_miners": 197,
+   "total_deployed_sol": 14.781114666,
+   "collected_at": "2026-11-13T08:03:47.131314+00:00"
+  },
+  {
+   "round": 472504,
+   "motherlode_ore": 198.2,
+   "winner_tile": 21,
+   "total_miners": 205,
+   "total_deployed_sol": 14.264487189,
+   "collected_at": "2026-11-12T08:33:02.140863+00:00"
+  },
+  {
+   "round": 471513,
+   "motherlode_ore": 99.0,
+   "winner_tile": 15,
+   "total_miners": 200,
+   "total_deployed_sol": 12.409483272,
+   "collected_at": "2026-11-11T11:09:04.582104+00:00"
+  },
+  {
+   "round": 471018,
+   "motherlode_ore": 150.0,
+   "winner_tile": 19,
+   "total_miners": 200,
+   "total_deployed_sol": 13.587667972,
+   "collected_at": "2026-11-11T00:29:28.726853+00:00"
+  },
+  {
+   "round": 470268,
+   "motherlode_ore": 71.2,
+   "winner_tile": 2,
+   "total_miners": 187,
+   "total_deployed_sol": 11.793183478,
+   "collected_at": "2026-11-10T08:18:21.222486+00:00"
+  },
+  {
+   "round": 469912,
+   "motherlode_ore": 2.4,
+   "winner_tile": 23,
+   "total_miners": 198,
+   "total_deployed_sol": 11.10767763,
+   "collected_at": "2026-11-10T00:38:43.202950+00:00"
+  },
+  {
+   "round": 469900,
+   "motherlode_ore": 265.0,
+   "winner_tile": 19,
+   "total_miners": 220,
+   "total_deployed_sol": 16.261581906,
+   "collected_at": "2026-11-10T00:23:14.938072+00:00"
+  },
+  {
+   "round": 468575,
+   "motherlode_ore": 79.0,
+   "winner_tile": 4,
+   "total_miners": 213,
+   "total_deployed_sol": 12.597751041,
+   "collected_at": "2026-11-08T19:48:20.414485+00:00"
+  },
+  {
+   "round": 468180,
+   "motherlode_ore": 116.8,
+   "winner_tile": 15,
+   "total_miners": 212,
+   "total_deployed_sol": 13.337792519,
+   "collected_at": "2026-11-08T11:20:07.448908+00:00"
+  },
+  {
+   "round": 467596,
+   "motherlode_ore": 81.6,
+   "winner_tile": 20,
+   "total_miners": 223,
+   "total_deployed_sol": 13.92802036,
+   "collected_at": "2026-11-07T22:40:32.730305+00:00"
+  },
+  {
+   "round": 467188,
+   "motherlode_ore": 51.0,
+   "winner_tile": 2,
+   "total_miners": 219,
+   "total_deployed_sol": 13.449549836,
+   "collected_at": "2026-11-07T13:53:57.817649+00:00"
+  },
+  {
+   "round": 466933,
+   "motherlode_ore": 47.6,
+   "winner_tile": 20,
+   "total_miners": 204,
+   "total_deployed_sol": 13.07733478,
+   "collected_at": "2026-11-07T08:23:53.884150+00:00"
+  },
+  {
+   "round": 466695,
+   "motherlode_ore": 42.6,
+   "winner_tile": 13,
+   "total_miners": 214,
+   "total_deployed_sol": 12.927920517,
+   "collected_at": "2026-11-07T03:17:15.910382+00:00"
+  },
+  {
+   "round": 466482,
+   "motherlode_ore": 308.4,
+   "winner_tile": 24,
+   "total_miners": 242,
+   "total_deployed_sol": 17.934453468,
+   "collected_at": "2026-11-06T22:41:35.926624+00:00"
+  },
+  {
+   "round": 464940,
+   "motherlode_ore": 43.2,
+   "winner_tile": 11,
+   "total_miners": 243,
+   "total_deployed_sol": 14.699567471,
+   "collected_at": "2026-11-05T13:26:48.172007+00:00"
+  },
+  {
+   "round": 464724,
+   "motherlode_ore": 162.6,
+   "winner_tile": 22,
+   "total_miners": 237,
+   "total_deployed_sol": 17.294808697,
+   "collected_at": "2026-11-05T08:49:04.848136+00:00"
+  },
+  {
+   "round": 463911,
+   "motherlode_ore": 194.0,
+   "winner_tile": 4,
+   "total_miners": 237,
+   "total_deployed_sol": 18.492806907,
+   "collected_at": "2026-11-04T15:17:08.281267+00:00"
+  },
+  {
+   "round": 462941,
+   "motherlode_ore": 82.8,
+   "winner_tile": 20,
+   "total_miners": 227,
+   "total_deployed_sol": 15.806245403,
+   "collected_at": "2026-11-03T18:21:38.252232+00:00"
+  },
+  {
+   "round": 462527,
+   "motherlode_ore": 37.4,
+   "winner_tile": 24,
+   "total_miners": 192,
+   "total_deployed_sol": 14.036802507,
+   "collected_at": "2026-11-03T09:24:29.324989+00:00"
+  },
+  {
+   "round": 462340,
+   "motherlode_ore": 31.4,
+   "winner_tile": 2,
+   "total_miners": 204,
+   "total_deployed_sol": 14.260969551,
+   "collected_at": "2026-11-03T05:22:46.844514+00:00"
+  },
+  {
+   "round": 462183,
+   "motherlode_ore": 459.0,
+   "winner_tile": 12,
+   "total_miners": 254,
+   "total_deployed_sol": 34.154563972,
+   "collected_at": "2026-11-03T02:00:51.776348+00:00"
+  },
+  {
+   "round": 459888,
+   "motherlode_ore": 30.8,
+   "winner_tile": 18,
+   "total_miners": 212,
+   "total_deployed_sol": 13.641939338,
+   "collected_at": "2026-11-01T00:37:06.507616+00:00"
+  },
+  {
+   "round": 459734,
+   "motherlode_ore": 222.2,
+   "winner_tile": 21,
+   "total_miners": 227,
+   "total_deployed_sol": 23.522770757,
+   "collected_at": "2026-10-31T21:18:36.394191+00:00"
+  },
+  {
+   "round": 458623,
+   "motherlode_ore": 155.2,
+   "winner_tile": 22,
+   "total_miners": 221,
+   "total_deployed_sol": 20.162293918,
+   "collected_at": "2026-10-30T21:26:35.206425+00:00"
+  },
+  {
+   "round": 457847,
+   "motherlode_ore": 85.6,
+   "winner_tile": 13,
+   "total_miners": 237,
+   "total_deployed_sol": 14.749188943,
+   "collected_at": "2026-10-30T04:47:16.407600+00:00"
+  },
+  {
+   "round": 457419,
+   "motherlode_ore": 173.6,
+   "winner_tile": 13,
+   "total_miners": 223,
+   "total_deployed_sol": 19.501724489,
+   "collected_at": "2026-10-29T19:35:47.799833+00:00"
+  },
+  {
+   "round": 456551,
+   "motherlode_ore": 46.8,
+   "winner_tile": 12,
+   "total_miners": 239,
+   "total_deployed_sol": 14.89519367,
+   "collected_at": "2026-10-29T00:58:50.008543+00:00"
+  },
+  {
+   "round": 456317,
+   "motherlode_ore": 31.6,
+   "winner_tile": 13,
+   "total_miners": 250,
+   "total_deployed_sol": 14.893016979,
+   "collected_at": "2026-10-28T19:58:41.880103+00:00"
+  },
+  {
+   "round": 456159,
+   "motherlode_ore": 47.6,
+   "winner_tile": 11,
+   "total_miners": 242,
+   "total_deployed_sol": 15.111253942,
+   "collected_at": "2026-10-28T16:35:04.372285+00:00"
+  },
+  {
+   "round": 455921,
+   "motherlode_ore": 104.2,
+   "winner_tile": 17,
+   "total_miners": 247,
+   "total_deployed_sol": 16.963779043,
+   "collected_at": "2026-10-28T11:30:57.388864+00:00"
+  },
+  {
+   "round": 455400,
+   "motherlode_ore": 12.6,
+   "winner_tile": 23,
+   "total_miners": 241,
+   "total_deployed_sol": 15.113781049,
+   "collected_at": "2026-10-28T00:22:46.255977+00:00"
+  },
+  {
+   "round": 455337,
+   "motherlode_ore": 168.6,
+   "winner_tile": 7,
+   "total_miners": 253,
+   "total_deployed_sol": 18.043694943,
+   "collected_at": "2026-10-27T23:01:18.040869+00:00"
+  },
+  {
+   "round": 454494,
+   "motherlode_ore": 67.6,
+   "winner_tile": 15,
+   "total_miners": 227,
+   "total_deployed_sol": 16.107857893,
+   "collected_at": "2026-10-27T05:01:14.895175+00:00"
+  },
+  {
+   "round": 454156,
+   "motherlode_ore": 10.4,
+   "winner_tile": 22,
+   "total_miners": 242,
+   "total_deployed_sol": 15.605342044,
+   "collected_at": "2026-10-26T21:46:06.662971+00:00"
+  },
+  {
+   "round": 454104,
+   "motherlode_ore": 131.4,
+   "winner_tile": 21,
+   "total_miners": 253,
+   "total_deployed_sol": 18.535083809,
+   "collected_at": "2026-10-26T20:38:51.697732+00:00"
+  },
+  {
+   "round": 453447,
+   "motherlode_ore": 118.6,
+   "winner_tile": 11,
+   "total_miners": 232,
+   "total_deployed_sol": 15.883124165,
+   "collected_at": "2026-10-26T14:12:54.281826+00:00"
+  },
+  {
+   "round": 449662,
+   "motherlode_ore": 121.6,
+   "winner_tile": 11,
+   "total_miners": 181,
+   "total_deployed_sol": 12.35447725,
+   "collected_at": "2026-10-23T01:28:00.204531+00:00"
+  },
+  {
+   "round": 448770,
+   "motherlode_ore": 44.8,
+   "winner_tile": 23,
+   "total_miners": 177,
+   "total_deployed_sol": 10.938378073,
+   "collected_at": "2026-10-21T22:25:09.017791+00:00"
+  },
+  {
+   "round": 448546,
+   "motherlode_ore": 61.0,
+   "winner_tile": 4,
+   "total_miners": 170,
+   "total_deployed_sol": 11.67253568,
+   "collected_at": "2026-10-21T17:23:30.383837+00:00"
+  },
+  {
+   "round": 448241,
+   "motherlode_ore": 21.6,
+   "winner_tile": 23,
+   "total_miners": 160,
+   "total_deployed_sol": 10.348663045,
+   "collected_at": "2026-10-21T10:51:25.456908+00:00"
+  },
+  {
+   "round": 448133,
+   "motherlode_ore": 286.2,
+   "winner_tile": 6,
+   "total_miners": 170,
+   "total_deployed_sol": 15.773746178,
+   "collected_at": "2026-10-21T08:30:23.354750+00:00"
+  },
+  {
+   "round": 446702,
+   "motherlode_ore": 66.2,
+   "winner_tile": 18,
+   "total_miners": 158,
+   "total_deployed_sol": 10.325032843,
+   "collected_at": "2026-10-20T01:16:25.231273+00:00"
+  },
+  {
+   "round": 446371,
+   "motherlode_ore": 75.2,
+   "winner_tile": 21,
+   "total_miners": 153,
+   "total_deployed_sol": 10.457069115,
+   "collected_at": "2026-10-19T18:01:36.510651+00:00"
+  },
+  {
+   "round": 445995,
+   "motherlode_ore": 397.2,
+   "winner_tile": 9,
+   "total_miners": 171,
+   "total_deployed_sol": 16.111407228,
+   "collected_at": "2026-10-19T09:51:10.770882+00:00"
+  },
+  {
+   "round": 444009,
+   "motherlode_ore": 98.6,
+   "winner_tile": 14,
+   "total_miners": 156,
+   "total_deployed_sol": 10.990549497,
+   "collected_at": "2026-10-17T14:35:35.438053+00:00"
+  },
+  {
+   "round": 443516,
+   "motherlode_ore": 103.0,
+   "winner_tile": 11,
+   "total_miners": 164,
+   "total_deployed_sol": 10.806794794,
+   "collected_at": "2026-10-17T03:52:04.005222+00:00"
+  },
+  {
+   "round": 443001,
+   "motherlode_ore": 58.0,
+   "winner_tile": 3,
+   "total_miners": 152,
+   "total_deployed_sol": 10.982777432,
+   "collected_at": "2026-10-16T16:26:55.032449+00:00"
+  },
+  {
+   "round": 442711,
+   "motherlode_ore": 47.8,
+   "winner_tile": 13,
+   "total_miners": 141,
+   "total_deployed_sol": 10.650179497,
+   "collected_at": "2026-10-16T09:57:39.945145+00:00"
+  },
+  {
+   "round": 442472,
+   "motherlode_ore": 134.0,
+   "winner_tile": 15,
+   "total_miners": 151,
+   "total_deployed_sol": 11.504502702,
+   "collected_at": "2026-10-16T04:46:55.365977+00:00"
+  },
+  {
+   "round": 441802,
+   "motherlode_ore": 22.8,
+   "winner_tile": 9,
+   "total_miners": 149,
+   "total_deployed_sol": 9.228673032,
+   "collected_at": "2026-10-15T15:27:04.489334+00:00"
+  },
+  {
+   "round": 441688,
+   "motherlode_ore": 115.8,
+   "winner_tile": 19,
+   "total_miners": 149,
+   "total_deployed_sol": 10.226023172,
+   "collected_at": "2026-10-15T13:28:10.490270+00:00"
+  },
+  {
+   "round": 441109,
+   "motherlode_ore": 19.0,
+   "winner_tile": 2,
+   "total_miners": 151,
+   "total_deployed_sol": 9.692725332,
+   "collected_at": "2026-10-15T03:31:02.486680+00:00"
+  },
+  {
+   "round": 441014,
+   "motherlode_ore": 57.4,
+   "winner_tile": 22,
+   "total_miners": 147,
+   "total_deployed_sol": 10.24095611,
+   "collected_at": "2026-10-15T01:42:40.930880+00:00"
+  },
+  {
+   "round": 440727,
+   "motherlode_ore": 71.4,
+   "winner_tile": 13,
+   "total_miners": 151,
+   "total_deployed_sol": 10.960136772,
+   "collected_at": "2026-10-14T20:44:16.435131+00:00"
+  },
+  {
+   "round": 440370,
+   "motherlode_ore": 20.8,
+   "winner_tile": 14,
+   "total_miners": 153,
+   "total_deployed_sol": 9.659958163,
+   "collected_at": "2026-10-14T14:27:33.451825+00:00"
+  },
+  {
+   "round": 440266,
+   "motherlode_ore": 164.6,
+   "winner_tile": 2,
+   "total_miners": 154,
+   "total_deployed_sol": 12.554095764,
+   "collected_at": "2026-10-14T12:35:53.042054+00:00"
+  },
+  {
+   "round": 439443,
+   "motherlode_ore": 330.2,
+   "winner_tile": 2,
+   "total_miners": 184,
+   "total_deployed_sol": 16.095729784,
+   "collected_at": "2026-10-13T22:03:44.892729+00:00"
+  }
+ ],
+ "history_count": 99,
+ "index_ready": false
+}

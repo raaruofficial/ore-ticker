@@ -1,0 +1,15 @@
+{
+ "feed": "ore-round-ticker",
+ "feed_version": "1.0.0",
+ "generated_at": "2026-12-04T04:44:16.429305+00:00",
+ "freshness": {
+  "watermark_round": 496632,
+  "watermark_updated_at": "2026-12-04T04:43:43.576948+00:00"
+ },
+ "sources": {
+  "settled_rounds": "ore-poller data/rounds_v4.jsonl (read-only)",
+  "motherlode_latest": "ore-poller state/motherlode_alert.json (read-only)",
+  "wallet_history": "ore-poller data/miners_v4.jsonl + data/deploys/ (read-only)",
+  "live_round": "ORE Board + Round accounts via public RPC"
+ }
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ORE Ticker — feed snapshot</title></head>
+<body>
+<h1>ORE Ticker feed (static snapshot)</h1>
+<p>This is the static snapshot shape of the ORE Round Ticker feed,
+published from the feed's <code>--emit</code> output. Endpoints, in the
+app's path shape:</p>
+<ul>
+  <li><a href="v1/round">v1/round</a> — live round (on-chain read at
+      emit time) + latest settled round</li>
+  <li><a href="v1/motherlodes">v1/motherlodes</a> — latest motherlode
+      + full history</li>
+  <li><a href="v1/meta">v1/meta</a> — feed version, freshness, sources</li>
+</ul>
+<p>The same payloads are also served under their emit names
+(<code>round.json</code>, <code>motherlodes.json</code>,
+<code>meta.json</code>). The wallet lookup endpoint exists only on
+the live feed service; it is not part of the static snapshot.</p>
+</body>
+</html>
